@@ -1,0 +1,25 @@
+.scene-container {
+  position: relative;
+  width: 100%;
+  margin: auto;
+      max-width: 1000px;
+      margin: 50px;
+
+  .scene-bg {
+    width: 100%;
+    display: block;
+  }
+
+  .clue {
+    position: absolute;
+    cursor: pointer;
+    transition: transform 0.2s;
+    &:hover {
+      transform: scale(1.1);
+    }
+    img {
+      width: 32px;
+      height: 32px;
+    }
+  }
+}

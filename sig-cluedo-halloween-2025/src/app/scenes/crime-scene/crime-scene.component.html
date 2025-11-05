@@ -1,0 +1,15 @@
+<div class="scene-container">
+  <img src="images/scene-background.png" alt="Scene de crime" class="scene-bg">
+
+  @for (clue of clues; track $index) {
+      <div
+    class="clue"
+    [style.top.%]="clue.y"
+    [style.left.%]="clue.x"
+    (click)="openClue(clue)"
+  >
+    <img [src]="clue.icon" [alt]="clue.id">
+  </div>
+  }
+
+</div>
